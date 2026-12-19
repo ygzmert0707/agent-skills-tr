@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # Ajan Becerileri
 
 [English edition](https://github.com/ygzmert0707/agent-skills) · Codex, Claude Code ve Google Antigravity için bağımsız kullanılabilen altı Türkçe beceri.
@@ -45,3 +47,8 @@ Model ve alt ajan erişimi oturuma bağlıdır. Bu paket izin vermez veya hesap 
 ## Katkılar
 
 Tasarım Yagiz Mert’e aittir. Yazım, çeviri ve doğrulamada Codex kullanıldı. Orkestrasyon yaklaşımında [Paul Berg](https://github.com/paulrberg/agent-skills/tree/main/skills/orchestration) ve [Parallel](https://github.com/am-will/codex-skills/tree/main/skills/parallel) çalışmalarından yararlanıldı. Bunların ayrıca kurulması gerekmez.
+
+## Lisans
+
+Bu proje MIT Lisansı kapsamında lisanslanmıştır.
+Detaylar için [LICENSE](LICENSE) dosyasına bakınız.

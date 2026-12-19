@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proje Promptları"
+  short_description: "Başlangıç ve devam talimatlarını ayrı dosyalara yazar"
+  default_prompt: "$project-prompts Bu konuşmadan Claude Code için başlangıç ve devam dosyalarını hazırla."

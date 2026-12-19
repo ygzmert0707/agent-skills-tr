@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kota Kontrolü"
+  short_description: "Kalan kullanım kotasına göre ara verme kararı önerir"
+  default_prompt: "$usage-check Haftalık kotamın %12’si kaldı. Ara vermeli miyim?"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ödev Yol Haritası"
+  short_description: "Ödev yönergesini adımlara ve teslim kontrollerine ayırır"
+  default_prompt: "$odev-yol-haritasi Yönergemden dört günlük bir plan çıkar. Çözümü bana bırak."

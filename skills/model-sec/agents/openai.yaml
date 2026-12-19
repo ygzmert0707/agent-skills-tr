@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Seç"
+  short_description: "Göreve uygun tek bir model veya düşünme seviyesi önerir"
+  default_prompt: "$model-sec Fast, Balanced ve Deep arasından basit bir yeniden adlandırma için seçim yap."

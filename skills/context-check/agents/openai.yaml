@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bağlam Kontrolü"
+  short_description: "Yeni sohbet gerekip gerekmediğini değerlendirir"
+  default_prompt: "$context-check Bağlamın %82’si doldu. Büyük bir inceleme öncesinde devir gerekli mi?"

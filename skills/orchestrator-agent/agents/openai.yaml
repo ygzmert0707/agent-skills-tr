@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orkestratör Ajan"
+  short_description: "Alt ajanların görevlerini dağıtır ve sonuçlarını doğrular"
+  default_prompt: "$orchestrator-agent İki alt ajanla planı ve arayüzü incele. Dosya değiştirme."
